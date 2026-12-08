@@ -1,6 +1,8 @@
-def create_comedy():
-    print("Generating a funny comedy idea...")
-    print("A robot tries to cook dinner!")
-    print("Result: The kitchen becomes a disaster!")
+ # AI Comedy Studio 
 
-create_comedy()
+def welcome():
+    print("welcome to AI comedy studio")
+    print("lets create funny vedios!")
+    print("our comedy journey starts now!")
+
+welcome()
